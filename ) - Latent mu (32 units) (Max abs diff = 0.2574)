@@ -1,0 +1,92 @@
+[33mcommit c04fceddd2dbbf0bcead47b39633fb0e244ed8ae[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: trt005 <129990972+trt005@users.noreply.github.com>
+Date:   Wed Dec 2 17:54:08 2026 -0800
+
+    Added RSA, RDMs, CKA for both networks
+
+ project.ipynb | 877 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m----[m
+ 1 file changed, 827 insertions(+), 50 deletions(-)
+
+[33mcommit 8fc76a9c603d5f330e38fb484d5b47c476b05eea[m
+Author: Antony Munkhchuluun <165747900+AntonyBooming@users.noreply.github.com>
+Date:   Wed Dec 2 15:32:57 2026 -0800
+
+    Add information loss analysis
+
+ project.ipynb | 2 [31m--[m
+ 1 file changed, 2 deletions(-)
+
+[33mcommit 515c166f3281e033498a45f17c210812ed40cdc4[m
+Author: Antony Munkhchuluun <165747900+AntonyBooming@users.noreply.github.com>
+Date:   Wed Dec 2 15:28:30 2026 -0800
+
+    Add information loss analysis
+
+ project.ipynb | 740 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m------[m
+ 1 file changed, 675 insertions(+), 65 deletions(-)
+
+[33mcommit 72919e540b1eaf6bf019eeb45ac7aa0ffcb4ad4a[m
+Author: hanselp99 <hanselp99@gmail.com>
+Date:   Tue Dec 1 22:00:44 2026 -0800
+
+    Edited and Altered the organization. Included PCA and Tuning and NN fixes.
+
+ project.ipynb | 413 [32m+++++++++++++++++++++++++++++++++++[m[31m-----------------------[m
+ 1 file changed, 252 insertions(+), 161 deletions(-)
+
+[33mcommit b0c8104d91b95a16244b6fba828d07357cd0c28f[m
+Author: trt005 <129990972+trt005@users.noreply.github.com>
+Date:   Mon Nov 30 22:51:32 2026 -0800
+
+    Adjusted the scale for RDM
+
+ project.ipynb | 32 [32m+++++++++++++++++[m[31m---------------[m
+ 1 file changed, 17 insertions(+), 15 deletions(-)
+
+[33mcommit 89481f4758c1e727b4b7ef1c46ebfb13ae35917a[m
+Author: hanselp99 <hanselp99@gmail.com>
+Date:   Mon Nov 30 04:50:49 2026 -0800
+
+    Included PCA for the three focuses on reconstruction and gave template PCA code. Working on improving the model and preserving style.
+
+ project.ipynb | 460 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m----[m
+ 1 file changed, 432 insertions(+), 28 deletions(-)
+
+[33mcommit dd7286dc954961d262031555c42d46b3134a29d0[m
+Author: hanselp99 <hanselp99@gmail.com>
+Date:   Sun Nov 29 22:48:49 2026 -0800
+
+    Implemented tuning heatmaps for reconstruction, stroke thickness, slant degree.
+
+ project.ipynb | 255 [32m+++++++++++++++++++++++++++++++++++++++++++++++++[m[31m---------[m
+ 1 file changed, 217 insertions(+), 38 deletions(-)
+
+[33mcommit be8033b34e2e6fb605c36d5b4ac0ca59adc647c2[m
+Author: trt005 <129990972+trt005@users.noreply.github.com>
+Date:   Thu Nov 26 20:34:52 2026 -0800
+
+    Added RSA, RDM, CKA
+
+ project.ipynb | 173 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m----[m
+ 1 file changed, 162 insertions(+), 11 deletions(-)
+
+[33mcommit 163743d9050db4d8394e60785331e09ff5f6b2cf[m
+Author: hanselp99 <hanselp99@gmail.com>
+Date:   Tue Nov 24 19:16:49 2026 -0800
+
+    Updated Assignment 7
+
+ assignment7.ipynb | 348 [32m++++++++++++++++++++++++++++++++++++++++++++++[m[31m--------[m
+ project.ipynb     | 142 [32m+++++++++++[m[31m-----------[m
+ 2 files changed, 370 insertions(+), 120 deletions(-)
+
+[33mcommit 12ae94067ddd24aa636a6df2702474385d8a7291[m
+Author: Antony Munkhchuluun <165747900+AntonyBooming@users.noreply.github.com>
+Date:   Tue Nov 24 11:09:05 2026 -0800
+
+    Add files via upload
+    
+    vae and differences on layers of MNIST network(Week 9, DSC180A)
+
+ mnist_setup.ipynb | 527 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ 1 file changed, 527 insertions(+)
