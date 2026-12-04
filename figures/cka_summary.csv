@@ -1,0 +1,4 @@
+Layer comparison,Two-headed,Three-headed,Difference
+Layer 1 (256) → Layer 2 (64),0.63892084,0.8045944,0.16567355
+Layer 2 (64) → Bottleneck (32),0.9333325,0.65007097,-0.28326154
+Layer 1 (256) → Bottleneck (32),0.482982,0.4822973,-0.00068470836
