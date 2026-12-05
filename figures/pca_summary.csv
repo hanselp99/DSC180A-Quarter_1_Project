@@ -1,7 +1,7 @@
 Network,Layer,Units,PCs for 90%,Fraction of units,First 2 PCs variance,First 3 PCs variance
-Two-headed,Layer 1 (256),256,110,0.4296875,0.13767329,0.19271526
-Two-headed,Layer 2 (64),64,22,0.34375,0.29409024,0.361736
-Two-headed,Bottleneck (32),32,10,0.3125,0.4689734,0.55839294
-Three-headed,Layer 1 (256),256,56,0.21875,0.20220146,0.27635443
-Three-headed,Layer 2 (64),64,21,0.328125,0.32765415,0.41062135
-Three-headed,Bottleneck (32),32,15,0.46875,0.37458956,0.47960624
+Two-headed,Layer 1 (256),256,112,0.4375,0.13468367,0.18935138
+Two-headed,Layer 2 (64),64,23,0.359375,0.2863541,0.35745043
+Two-headed,Bottleneck (32),32,10,0.3125,0.46430308,0.55284894
+Three-headed,Layer 1 (256),256,56,0.21875,0.20335439,0.27733895
+Three-headed,Layer 2 (64),64,21,0.328125,0.311505,0.39550632
+Three-headed,Bottleneck (32),32,15,0.46875,0.3810301,0.47699112
